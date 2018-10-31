@@ -221,14 +221,11 @@ From the event object we can get the element that the event was triggered from b
 
 ### A dynamic input field
 
-To create an input field that updates some text within the same component we can do the following...
+To create an input field that updates some text we can do the following...
 
 ```javascript
 
 export function render(params) {
-  if (!getState('greeting')) {
-    updateState('greeting', 'hello world');
-  }
   return component(
     params.instance,
     `
@@ -257,7 +254,8 @@ and display-component looks like...
 ```javascript
 
 export function render() {
-  return component('display-component', `<p>${ getState('greeting')}</p>`);
+  // If greeting has not been set, show 'hello'
+  return component('display-component', `<p>${ getState('greeting') || 'hello'}</p>`);
 }
 
 ```
@@ -265,7 +263,7 @@ export function render() {
 Here we have used the Store / State API to get and update the State's 'greeting' node.
 If 'greeting' hasn't been set yet, we first update it to be 'hello world'.
 We display this greeting between the `<p>` tags in the display-component.
-From there on, whenever the user types into the text field, the 'greeting' node is updated, and the component is re-rendered.
+From there on, whenever the user types into the text field, the 'greeting' node is updated, and the display-component is re-rendered.
 
 The finer detail...
 
