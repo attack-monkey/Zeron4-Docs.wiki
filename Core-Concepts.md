@@ -150,7 +150,7 @@ export function render() {
 
 The params object is passed into the component's render function and also includes an `instance` property, which is collected from the id.
 
-eg. `<my-component id='my-instance'></my-component` will pass through an `instance` property of 'my-instance' via the `params` object... even if `data-params` hasn't been defined.
+eg. `<my-component id='my-instance'></my-component>` will pass through an `instance` property of 'my-instance' via the `params` object... even if `data-params` hasn't been defined.
 
 The `component` function takes a name and a template. The name actually defines where in the DOM the component will mount to. The passed in instance property can therefore be used to instruct the component to mount into the DOM node matching that id.
 
