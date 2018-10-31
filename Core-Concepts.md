@@ -130,8 +130,6 @@ export function render() {
 ```
 
 
-```
-
 For complex objects that contain single and double quotes or html tages - use `encode` + `data-params-encoded`...
 
 ```javascript
