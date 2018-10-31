@@ -166,7 +166,7 @@ export function render(params) {
 
 If `params.instance` = 'my-instance', then the rendered component is mounted into `< ... id="my-instance"></...>`
 
-## Viewport component
+## Bootstrapping / Starter-kit
 
 If you followed the getting started guide, you should already have a viewport component located in src/components/viewport/viewport.component.ts
 
